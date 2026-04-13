@@ -1,0 +1,1617 @@
+﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pearl Dental Clinic & Implant Centre | Best Dentist in Pune</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><text y='50%' x='50%' dominant-baseline='middle' text-anchor='middle' font-size='48'>🦷</text></svg>"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <style>
+      :root {
+        --teal: #1a6b6b;
+        --teal-light: #2a9090;
+        --teal-dark: #0f4a4a;
+        --gold: #c9a84c;
+        --gold-light: #e8c97a;
+        --cream: #fdf8f2;
+        --white: #ffffff;
+        --text-dark: #1a1a1a;
+        --text-mid: #444;
+        --text-light: #777;
+        --border: #e0d8cc;
+      }
+
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "DM Sans", sans-serif;
+        background: var(--cream);
+        color: var(--text-dark);
+        overflow-x: hidden;
+      }
+
+      /* ── TOP BAR ── */
+      .topbar {
+        background: var(--teal-dark);
+        color: #c9eded;
+        font-size: 0.78rem;
+        padding: 8px 0;
+        letter-spacing: 0.04em;
+      }
+      .topbar-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 24px;
+        display: flex;
+        gap: 28px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .topbar a {
+        color: #c9eded;
+        text-decoration: none;
+      }
+      .topbar a:hover {
+        color: var(--gold-light);
+      }
+      .topbar-right {
+        margin-left: auto;
+      }
+
+      /* ── NAVBAR ── */
+      nav {
+        background: var(--white);
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.07);
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      .nav-inner {
+        max-width: 1200px;
+        margin: auto;
+        padding: 0 24px;
+        display: flex;
+        align-items: center;
+        height: 72px;
+        gap: 32px;
+      }
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: var(--teal-dark);
+  text-decoration: none;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+
+  display: flex;           /* ADD THIS */
+  align-items: center;     /* ADD THIS */
+  gap: 8px;                /* ADD THIS */
+}
+
+.logo-icon {
+  font-size: 1.4rem;
+}
+
+      .logo span {
+        color: var(--gold);
+      }
+      .nav-links {
+        display: flex;
+        gap: 28px;
+        list-style: none;
+        margin-left: auto;
+        align-items: center;
+      }
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text-mid);
+        font-size: 0.88rem;
+        font-weight: 500;
+        letter-spacing: 0.02em;
+        transition: color 0.2s;
+      }
+      .nav-links a:hover {
+        color: var(--teal);
+      }
+      .nav-cta {
+        background: var(--teal);
+        color: var(--white) !important;
+        padding: 10px 22px;
+        border-radius: 4px;
+        font-weight: 600 !important;
+        transition: background 0.2s !important;
+      }
+      .nav-cta:hover {
+        background: var(--teal-dark) !important;
+        color: var(--white) !important;
+      }
+
+      /* ── HERO ── */
+      .hero {
+        background: linear-gradient(
+          135deg,
+          var(--teal-dark) 0%,
+          var(--teal) 55%,
+          #2a9090 100%
+        );
+        color: var(--white);
+        padding: 90px 24px 80px;
+        position: relative;
+        overflow: hidden;
+      }
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: -60px;
+        right: -60px;
+        width: 420px;
+        height: 420px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.04);
+        pointer-events: none;
+      }
+      .hero::after {
+        content: "";
+        position: absolute;
+        bottom: -80px;
+        left: -40px;
+        width: 320px;
+        height: 320px;
+        border-radius: 50%;
+        background: rgba(201, 168, 76, 0.12);
+        pointer-events: none;
+      }
+      .hero-inner {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: 1fr 420px;
+        gap: 60px;
+        align-items: center;
+        position: relative;
+        z-index: 1;
+      }
+      .hero-tag {
+        display: inline-block;
+        background: rgba(201, 168, 76, 0.2);
+        border: 1px solid var(--gold);
+        color: var(--gold-light);
+        padding: 5px 14px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        margin-bottom: 20px;
+      }
+      .hero h1 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 3.2rem;
+        line-height: 1.12;
+        font-weight: 700;
+        margin-bottom: 20px;
+      }
+      .hero h1 em {
+        font-style: italic;
+        color: var(--gold-light);
+      }
+      .hero p {
+        font-size: 1rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.82);
+        max-width: 520px;
+        margin-bottom: 32px;
+      }
+      .hero-btns {
+        display: flex;
+        gap: 14px;
+        flex-wrap: wrap;
+      }
+      .btn-primary {
+        background: var(--gold);
+        color: var(--teal-dark);
+        padding: 14px 28px;
+        border-radius: 4px;
+        font-weight: 700;
+        font-size: 0.9rem;
+        text-decoration: none;
+        letter-spacing: 0.04em;
+        transition:
+          background 0.2s,
+          transform 0.15s;
+        display: inline-block;
+        cursor: pointer;
+        border: none;
+      }
+      .btn-primary:hover {
+        background: var(--gold-light);
+        transform: translateY(-1px);
+      }
+      .btn-outline {
+        border: 1.5px solid rgba(255, 255, 255, 0.5);
+        color: var(--white);
+        padding: 14px 28px;
+        border-radius: 4px;
+        font-weight: 500;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition:
+          border-color 0.2s,
+          background 0.2s;
+        display: inline-block;
+      }
+      .btn-outline:hover {
+        border-color: var(--white);
+        background: rgba(255, 255, 255, 0.08);
+      }
+
+      /* Appointment Card in Hero */
+      .appt-card {
+        background: var(--white);
+        border-radius: 12px;
+        padding: 32px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+      }
+      .appt-card h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.4rem;
+        color: var(--teal-dark);
+        margin-bottom: 6px;
+        font-weight: 700;
+      }
+      .appt-card p {
+        font-size: 0.82rem;
+        color: var(--text-light);
+        margin-bottom: 22px;
+      }
+      .field {
+        margin-bottom: 14px;
+      }
+      .field label {
+        display: block;
+        font-size: 0.78rem;
+        font-weight: 600;
+        color: var(--text-mid);
+        margin-bottom: 5px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+      }
+      .field input,
+      .field select,
+      .field textarea {
+        width: 100%;
+        border: 1.5px solid var(--border);
+        border-radius: 6px;
+        padding: 10px 12px;
+        font-size: 0.88rem;
+        font-family: "DM Sans", sans-serif;
+        color: var(--text-dark);
+        background: #fafafa;
+        outline: none;
+        transition: border-color 0.2s;
+      }
+      .field input:focus,
+      .field select:focus,
+      .field textarea:focus {
+        border-color: var(--teal);
+        background: white;
+      }
+      .field textarea {
+        resize: vertical;
+        min-height: 70px;
+      }
+      .field-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+      .submit-btn {
+        width: 100%;
+        background: var(--teal);
+        color: white;
+        border: none;
+        padding: 13px;
+        border-radius: 6px;
+        font-size: 0.92rem;
+        font-weight: 700;
+        cursor: pointer;
+        font-family: "DM Sans", sans-serif;
+        letter-spacing: 0.04em;
+        transition:
+          background 0.2s,
+          transform 0.15s;
+        margin-top: 6px;
+      }
+      .submit-btn:hover {
+        background: var(--teal-dark);
+        transform: translateY(-1px);
+      }
+      .submit-btn:disabled {
+        background: #aaa;
+        cursor: not-allowed;
+        transform: none;
+      }
+
+      .whatsapp-btn {
+        width: 100%;
+        background: #25d366;
+        color: white;
+        border: none;
+        padding: 11px;
+        border-radius: 6px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: "DM Sans", sans-serif;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        margin-top: 8px;
+        transition: background 0.2s;
+        text-decoration: none;
+      }
+      .whatsapp-btn:hover {
+        background: #1da851;
+      }
+
+      /* ── STATS BAND ── */
+      .stats-band {
+        background: var(--teal-dark);
+        color: white;
+        padding: 36px 24px;
+      }
+      .stats-inner {
+        max-width: 1200px;
+        margin: auto;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 20px;
+        text-align: center;
+      }
+      .stat-num {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.6rem;
+        font-weight: 700;
+        color: var(--gold-light);
+        line-height: 1;
+        margin-bottom: 6px;
+      }
+      .stat-label {
+        font-size: 0.82rem;
+        color: rgba(255, 255, 255, 0.7);
+        letter-spacing: 0.05em;
+      }
+
+      /* ── SECTIONS COMMON ── */
+      section {
+        padding: 80px 24px;
+      }
+      .section-inner {
+        max-width: 1200px;
+        margin: auto;
+      }
+      .section-tag {
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--teal);
+        margin-bottom: 10px;
+      }
+      .section-title {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 2.4rem;
+        font-weight: 700;
+        color: var(--teal-dark);
+        line-height: 1.15;
+        margin-bottom: 16px;
+      }
+      .section-title em {
+        font-style: italic;
+        color: var(--gold);
+      }
+      .section-sub {
+        font-size: 0.96rem;
+        color: var(--text-light);
+        line-height: 1.7;
+        max-width: 580px;
+      }
+
+      /* ── SERVICES ── */
+      .services-bg {
+        background: white;
+      }
+      .services-head {
+        text-align: center;
+        margin-bottom: 52px;
+      }
+      .services-head .section-sub {
+        margin: auto;
+      }
+      .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .service-card {
+        background: var(--cream);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        overflow: hidden;
+        transition:
+          box-shadow 0.2s,
+          transform 0.2s,
+          border-color 0.2s;
+        cursor: default;
+      }
+      .service-card:hover {
+        box-shadow: 0 8px 30px rgba(26, 107, 107, 0.12);
+        transform: translateY(-4px);
+        border-color: var(--teal-light);
+      }
+      .service-img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        display: block;
+      }
+      .service-content {
+        padding: 24px;
+      }
+      .service-icon {
+        font-size: 2.2rem;
+        margin-bottom: 16px;
+        display: block;
+      }
+      .service-card h4 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.25rem;
+        font-weight: 700;
+        color: var(--teal-dark);
+        margin-bottom: 10px;
+      }
+      .service-card p {
+        font-size: 0.86rem;
+        color: var(--text-light);
+        line-height: 1.65;
+      }
+
+      /* ── ABOUT ── */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+      }
+      .about-img-container {
+        position: relative;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+      }
+      .about-img {
+        width: 100%;
+        height: 440px;
+        object-fit: cover;
+        display: block;
+      }
+      .about-badge {
+        position: absolute;
+        bottom: 24px;
+        right: 24px;
+        background: var(--gold);
+        color: var(--teal-dark);
+        padding: 10px 18px;
+        border-radius: 8px;
+        font-size: 0.78rem;
+        font-weight: 700;
+        text-align: center;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+      }
+      .about-badge span {
+        display: block;
+        font-size: 1.4rem;
+        font-family: "Cormorant Garamond", serif;
+      }
+      .about-content .section-sub {
+        margin-bottom: 28px;
+      }
+      .about-points {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 30px;
+      }
+      .about-points li {
+        display: flex;
+        align-items: flex-start;
+        gap: 12px;
+        font-size: 0.9rem;
+        color: var(--text-mid);
+      }
+      .check {
+        color: var(--teal);
+        font-size: 1rem;
+        margin-top: 1px;
+        flex-shrink: 0;
+      }
+
+      /* ── CLINIC SHOWCASE ── */
+      .showcase-bg {
+        background: linear-gradient(
+          135deg,
+          var(--teal-dark) 0%,
+          var(--teal) 100%
+        );
+        color: white;
+      }
+      .showcase-head {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+      .showcase-head .section-title {
+        color: white;
+      }
+      .showcase-head .section-tag {
+        color: var(--gold-light);
+      }
+      .showcase-head .section-sub {
+        color: rgba(255, 255, 255, 0.8);
+        margin: auto;
+      }
+      .showcase-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .showcase-img {
+        width: 100%;
+        height: 260px;
+        object-fit: cover;
+        border-radius: 10px;
+        box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+        transition: transform 0.3s;
+      }
+      .showcase-img:hover {
+        transform: scale(1.03);
+      }
+
+      /* ── TESTIMONIALS ── */
+      .testimonials-bg {
+        background: var(--teal-dark);
+        color: white;
+      }
+      .testimonials-bg .section-title {
+        color: white;
+      }
+      .testimonials-bg .section-tag {
+        color: var(--gold-light);
+      }
+      .testimonials-bg .section-sub {
+        color: rgba(255, 255, 255, 0.7);
+      }
+      .test-head {
+        text-align: center;
+        margin-bottom: 48px;
+      }
+      .test-head .section-sub {
+        margin: auto;
+      }
+      .test-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+      .test-card {
+        background: rgba(255, 255, 255, 0.07);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        border-radius: 10px;
+        padding: 28px;
+      }
+      .stars {
+        color: var(--gold-light);
+        font-size: 1rem;
+        margin-bottom: 14px;
+        letter-spacing: 2px;
+      }
+      .test-card p {
+        font-size: 0.9rem;
+        line-height: 1.7;
+        color: rgba(255, 255, 255, 0.82);
+        margin-bottom: 20px;
+        font-style: italic;
+      }
+      .test-author {
+        font-weight: 600;
+        font-size: 0.85rem;
+        color: var(--gold-light);
+      }
+      .test-loc {
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.5);
+      }
+
+      /* ── BRANCHES ── */
+      .branches-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+        margin-top: 48px;
+      }
+      .branch-card {
+        border: 1.5px solid var(--border);
+        border-radius: 10px;
+        padding: 28px;
+        background: white;
+        transition:
+          box-shadow 0.2s,
+          transform 0.2s;
+      }
+      .branch-card:hover {
+        box-shadow: 0 8px 30px rgba(26, 107, 107, 0.1);
+        transform: translateY(-4px);
+      }
+      .branch-card h4 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--teal-dark);
+        margin-bottom: 8px;
+      }
+      .branch-card p {
+        font-size: 0.86rem;
+        color: var(--text-light);
+        line-height: 1.6;
+        margin-bottom: 12px;
+      }
+      .branch-phone {
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--teal);
+        text-decoration: none;
+      }
+      .branch-phone:hover {
+        text-decoration: underline;
+      }
+
+      /* ── FOOTER ── */
+      footer {
+        background: #0a2e2e;
+        color: rgba(255, 255, 255, 0.7);
+        padding: 56px 24px 28px;
+      }
+      .footer-inner {
+        max-width: 1200px;
+        margin: auto;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 48px;
+        margin-bottom: 40px;
+      }
+      .footer-brand .logo {
+        color: white;
+        font-size: 1.4rem;
+        display: block;
+        margin-bottom: 14px;
+      }
+      .footer-brand p {
+        font-size: 0.85rem;
+        line-height: 1.7;
+      }
+      footer h5 {
+        color: white;
+        font-size: 0.88rem;
+        font-weight: 700;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        margin-bottom: 16px;
+      }
+      footer ul {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+      }
+      footer ul a {
+        color: rgba(255, 255, 255, 0.65);
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: color 0.2s;
+      }
+      footer ul a:hover {
+        color: var(--gold-light);
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 22px;
+        text-align: center;
+        font-size: 0.78rem;
+        color: rgba(255, 255, 255, 0.4);
+      }
+
+      /* ── MODAL ── */
+      .modal-overlay {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.55);
+        z-index: 9999;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+      }
+      .modal-overlay.active {
+        display: flex;
+      }
+      .modal-box {
+        background: white;
+        border-radius: 14px;
+        padding: 40px;
+        max-width: 480px;
+        width: 100%;
+        text-align: center;
+        animation: modalIn 0.3s ease;
+      }
+      @keyframes modalIn {
+        from {
+          opacity: 0;
+          transform: scale(0.9);
+        }
+        to {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      .modal-icon {
+        font-size: 3.5rem;
+        margin-bottom: 14px;
+      }
+      .modal-box h3 {
+        font-family: "Cormorant Garamond", serif;
+        font-size: 1.8rem;
+        color: var(--teal-dark);
+        margin-bottom: 10px;
+        font-weight: 700;
+      }
+      .modal-box p {
+        font-size: 0.92rem;
+        color: var(--text-light);
+        line-height: 1.65;
+        margin-bottom: 24px;
+      }
+      .modal-actions {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+      .modal-close {
+        background: var(--cream);
+        border: 1.5px solid var(--border);
+        color: var(--text-mid);
+        padding: 11px 24px;
+        border-radius: 6px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        cursor: pointer;
+        font-family: "DM Sans", sans-serif;
+      }
+
+      /* ── TOAST ── */
+      .toast {
+        position: fixed;
+        bottom: 28px;
+        right: 28px;
+        background: var(--teal-dark);
+        color: white;
+        padding: 14px 22px;
+        border-radius: 8px;
+        font-size: 0.88rem;
+        font-weight: 500;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+        transform: translateY(80px);
+        opacity: 0;
+        transition: all 0.3s ease;
+        z-index: 99999;
+        max-width: 320px;
+      }
+      .toast.show {
+        transform: translateY(0);
+        opacity: 1;
+      }
+      .toast.success {
+        background: #1a7a4a;
+      }
+      .toast.error {
+        background: #b33a3a;
+      }
+
+      /* ── TRUST BADGES ── */
+      .trust-badges {
+        display: flex;
+        gap: 24px;
+        margin-top: 28px;
+        flex-wrap: wrap;
+      }
+      .trust-badge {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.8);
+      }
+      .trust-badge svg {
+        width: 20px;
+        height: 20px;
+        color: var(--gold-light);
+      }
+
+      @media (max-width: 900px) {
+        .hero-inner {
+          grid-template-columns: 1fr;
+        }
+        .appt-card {
+          max-width: 500px;
+        }
+        .services-grid,
+        .test-grid,
+        .branches-grid,
+        .showcase-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .about-grid {
+          grid-template-columns: 1fr;
+        }
+        .stats-inner {
+          grid-template-columns: 1fr 1fr;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 600px) {
+        .hero h1 {
+          font-size: 2.2rem;
+        }
+        .services-grid,
+        .test-grid,
+        .branches-grid,
+        .showcase-grid {
+          grid-template-columns: 1fr;
+        }
+        .nav-links {
+          display: none;
+        }
+      }
+    </style>
+
+  </head>
+  <body>
+    <!-- NAV -->
+    <nav>
+      <div class="nav-inner">
+        <a href="#" class="logo">
+          <span class="logo-icon">🦷</span>
+          Pearl <span>Dental</span>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#showcase">Clinic</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#book" class="nav-cta">Book Appointment</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="hero-text">
+          <div class="hero-tag">Trusted Since 1985 · Pune & Mumbai</div>
+          <h1>World-Class Dental Care for Your <em>Perfect Smile</em></h1>
+          <p>
+            Advanced digital dentistry for implants, cosmetic treatments, smile
+            makeovers, and complete oral health — delivered with compassion and
+            precision by Pune's leading specialists.
+          </p>
+          <div class="hero-btns">
+            <a href="#services" class="btn-primary">Explore Services</a>
+            <a href="#about" class="btn-outline">Meet Our Doctors</a>
+          </div>
+          <div class="trust-badges">
+            <div class="trust-badge">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                ></path>
+              </svg>
+              <span>ISO 9001 Certified</span>
+            </div>
+            <div class="trust-badge">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                ></path>
+              </svg>
+              <span>FDA Approved Equipment</span>
+            </div>
+            <div class="trust-badge">
+              <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"
+                ></path>
+              </svg>
+              <span>100% Sterilization</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- APPOINTMENT FORM -->
+        <div class="appt-card" id="book">
+          <h3>Book an Appointment</h3>
+          <p>Fill the form — the doctor will be notified instantly.</p>
+
+          <div class="field">
+            <label>Full Name</label>
+            <input
+              type="text"
+              id="patientName"
+              placeholder="e.g. Rahul Sharma"
+            />
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label>Phone</label>
+              <input
+                type="tel"
+                id="patientPhone"
+                placeholder="+91 98765 43210"
+              />
+            </div>
+            <div class="field">
+              <label>Email</label>
+              <input
+                type="email"
+                id="patientEmail"
+                placeholder="you@email.com"
+              />
+            </div>
+          </div>
+          <div class="field">
+            <label>Service Required</label>
+            <select id="service">
+              <option value="">— Select Service —</option>
+              <option>Dental Implants</option>
+              <option>Teeth Whitening</option>
+              <option>Smile Makeover</option>
+              <option>Root Canal Treatment</option>
+              <option>Orthodontics / Aligners</option>
+              <option>Porcelain Veneers</option>
+              <option>Crowns & Bridges</option>
+              <option>Pediatric Dentistry</option>
+              <option>Gum Treatment</option>
+              <option>Tooth Extraction</option>
+              <option>General Checkup</option>
+            </select>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label>Preferred Date</label>
+              <input type="date" id="apptDate" />
+            </div>
+            <div class="field">
+              <label>Preferred Time</label>
+              <select id="apptTime">
+                <option value="">— Select —</option>
+                <option>10:00 AM</option>
+                <option>10:30 AM</option>
+                <option>11:00 AM</option>
+                <option>11:30 AM</option>
+                <option>12:00 PM</option>
+                <option>12:30 PM</option>
+                <option>2:00 PM</option>
+                <option>2:30 PM</option>
+                <option>3:00 PM</option>
+                <option>3:30 PM</option>
+                <option>4:00 PM</option>
+                <option>4:30 PM</option>
+                <option>5:00 PM</option>
+                <option>5:30 PM</option>
+                <option>6:00 PM</option>
+                <option>6:30 PM</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label>Branch</label>
+            <select id="branch">
+              <option value="">— Select Branch —</option>
+              <option>Dhankawadi</option>
+              <option>Kasba Peth</option>
+              <option>Magarpatta</option>
+              <option>Mumbai (Grant Road)</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Message (optional)</label>
+            <textarea
+              id="msgField"
+              placeholder="Any specific concern or query..."
+            ></textarea>
+          </div>
+
+          <button
+            class="submit-btn"
+            id="submitBtn"
+            onclick="submitAppointment()"
+          >
+            📧 Confirm via Email
+          </button>
+          <a
+            class="whatsapp-btn"
+            id="whatsappBtn"
+            href="#"
+            onclick="sendWhatsApp(event)"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="white">
+              <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"
+              />
+            </svg>
+            Notify via WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS BAND -->
+    <div class="stats-band">
+      <div class="stats-inner">
+        <div>
+          <div class="stat-num">38+</div>
+          <div class="stat-label">Years of Excellence</div>
+        </div>
+        <div>
+          <div class="stat-num">15,000+</div>
+          <div class="stat-label">Happy Patients</div>
+        </div>
+        <div>
+          <div class="stat-num">4</div>
+          <div class="stat-label">Branches (Pune & Mumbai)</div>
+        </div>
+        <div>
+          <div class="stat-num">20+</div>
+          <div class="stat-label">Specialist Doctors</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SERVICES -->
+    <section class="services-bg" id="services">
+      <div class="section-inner">
+        <div class="services-head">
+          <div class="section-tag">What We Offer</div>
+          <h2 class="section-title">Comprehensive <em>Dental Services</em></h2>
+          <p class="section-sub">
+            From routine checkups to complex full-mouth rehabilitation — we
+            bring global standards of dentistry to Pune.
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <img
+              src="https://kimi-web-img.moonshot.cn/img/myimplantdentist.com.au/be7b314208b907754a11a6c169e1b92b878d8c6d.jpg"
+              alt="Dental Implants"
+              class="service-img"
+            />
+            <div class="service-content">
+              <h4>Dental Implants</h4>
+              <p>
+                Permanent, natural-looking tooth replacements using the latest
+                implant technology and digital planning.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="https://kimi-web-img.moonshot.cn/img/cdn-ilehnei.nitrocdn.com/79598f6257a248258c1b957b7def41265b817d56.jpeg"
+              alt="Smile Makeover"
+              class="service-img"
+            />
+            <div class="service-content">
+              <h4>Smile Makeover</h4>
+              <p>
+                Customised smile transformation combining veneers, whitening,
+                contouring, and other cosmetic procedures.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="https://kimi-web-img.moonshot.cn/img/www.dentevim.com/e676d06f12db35a79aebce9dc78da516fc4e5186.jpg"
+              alt="Root Canal"
+              class="service-img"
+            />
+            <div class="service-content">
+              <h4>Root Canal Treatment</h4>
+              <p>
+                Pain-free RCT using rotary instruments and digital x-rays for
+                accurate, fast results.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="https://kimi-web-img.moonshot.cn/img/prescottvalleyfamilydentistry.com/0650266dc549e0e1e9f08fcd329c5ad65e5465b6.jpg"
+              alt="Teeth Whitening"
+              class="service-img"
+            />
+            <div class="service-content">
+              <h4>Teeth Whitening</h4>
+              <p>
+                Professional-grade in-clinic and take-home whitening treatments
+                for a noticeably brighter smile.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="https://kimi-web-img.moonshot.cn/img/sirinyalidental.com/5c0dd8ad9f6deb1e3b730eec48044534b9959774.jpg"
+              alt="Orthodontics"
+              class="service-img"
+            />
+            <div class="service-content">
+              <h4>Orthodontics & Aligners</h4>
+              <p>
+                Clear aligners and braces for children, teens, and adults —
+                discreet and effective.
+              </p>
+            </div>
+          </div>
+          <div class="service-card">
+            <img
+              src="https://kimi-web-img.moonshot.cn/img/www.dentistryofwestbend.com/19b4bea91805465cb5974b8caba9a93a837ce091.jpg"
+              alt="Pediatric Dentistry"
+              class="service-img"
+            />
+            <div class="service-content">
+              <h4>Pediatric Dentistry</h4>
+              <p>
+                Child-friendly environment with gentle, specialised dental care
+                for your little ones.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="section-inner about-grid">
+        <div class="about-img-container">
+          <img
+            src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5"
+            alt="Our Dental Team"
+            class="about-img"
+          />
+          <div class="about-badge">
+            <span>38+</span>
+            Years Trusted
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-tag">Our Story</div>
+          <h2 class="section-title">
+            Pune's Most <em>Trusted</em> Dental Clinic Since 1985
+          </h2>
+          <p class="section-sub">
+            Pearl Dental Clinic & Implant Centre has served thousands of
+            families across Pune and Mumbai. Founded on values of precision,
+            compassion, and continuous learning — our doctors have trained in
+            the UK, Germany, and the USA to bring international-standard
+            dentistry home.
+          </p>
+          <ul class="about-points">
+            <li>
+              <span class="check">✔</span> Digital dentistry with cone-beam CT
+              scanning and CAD/CAM crowns
+            </li>
+            <li>
+              <span class="check">✔</span> Advanced sterilisation protocols
+              exceeding hospital standards
+            </li>
+            <li>
+              <span class="check">✔</span> Transparent pricing with EMI options
+              available
+            </li>
+            <li>
+              <span class="check">✔</span> Multilingual staff — Marathi, Hindi,
+              and English
+            </li>
+            <li>
+              <span class="check">✔</span> Dedicated NRI Dental Tourism support
+            </li>
+          </ul>
+          <a
+            href="#book"
+            class="btn-primary"
+            style="text-decoration: none; display: inline-block"
+            >Book a Consultation</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- CLINIC SHOWCASE -->
+    <section class="showcase-bg" id="showcase">
+      <div class="section-inner">
+        <div class="showcase-head">
+          <div class="section-tag">Our Facility</div>
+          <h2 class="section-title">State-of-the-Art <em>Dental Clinic</em></h2>
+          <p class="section-sub">
+            Experience world-class dental care in our modern, comfortable
+            facilities equipped with the latest technology.
+          </p>
+        </div>
+        <div class="showcase-grid">
+          <img
+            src="https://kimi-web-img.moonshot.cn/img/vitaarchitecture.com/c87adac4c20182779108088fd17365c5dcf55bbc.jpeg"
+            alt="Reception Area"
+            class="showcase-img"
+          />
+          <img
+            src="https://kimi-web-img.moonshot.cn/img/src.armincoinc.com/f28d5ebc6e8edc0305b8446f46c1943b94bd07ce.jpg"
+            alt="Treatment Room"
+            class="showcase-img"
+          />
+          <img
+            src="https://kimi-web-img.moonshot.cn/img/ameldental.com/3d1adfb416c39de6fcf0c019b36ee0e58df76d15.jpg"
+            alt="Modern Equipment"
+            class="showcase-img"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="testimonials-bg" id="testimonials">
+      <div class="section-inner">
+        <div class="test-head">
+          <div class="section-tag">Patient Stories</div>
+          <h2 class="section-title">What Our <em>Patients Say</em></h2>
+          <p class="section-sub">
+            Thousands of smiles transformed — here's what a few of them have to
+            say.
+          </p>
+        </div>
+        <div class="test-grid">
+          <div class="test-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              "Got my dental implants done here and the entire experience was
+              seamless. The doctor explained every step clearly. Highly
+              recommend to anyone considering implants in Pune."
+            </p>
+            <div class="test-author">Ananya Kulkarni</div>
+            <div class="test-loc">Magarpatta, Pune</div>
+          </div>
+          <div class="test-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              "My smile makeover turned out better than I imagined. The team is
+              professional, caring, and the clinic is spotlessly clean. One of
+              the best dental clinics in Pune."
+            </p>
+            <div class="test-author">Rohan Deshmukh</div>
+            <div class="test-loc">Dhankawadi, Pune</div>
+          </div>
+          <div class="test-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              "As an NRI, I was looking for a reliable clinic for my full mouth
+              rehabilitation. Pearl Dental delivered world-class treatment at a
+              fraction of the cost abroad. Outstanding."
+            </p>
+            <div class="test-author">Priya Nair</div>
+            <div class="test-loc">Dubai (via NRI Dental Tourism)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BRANCHES -->
+    <section id="branches" style="background: white">
+      <div class="section-inner">
+        <div class="section-tag">Our Locations</div>
+        <h2 class="section-title">Visit Us at a <em>Branch Near You</em></h2>
+        <div class="branches-grid">
+          <div class="branch-card">
+            <h4>🏥 Dhankawadi</h4>
+            <p>
+              Near Katraj, Pune — Our flagship clinic with full implant and
+              cosmetic dentistry setup.
+            </p>
+            <a href="tel:+919657886688" class="branch-phone">+91 9657886688</a>
+          </div>
+          <div class="branch-card">
+            <h4>🏥 Kasba Peth</h4>
+            <p>
+              Old Pune heritage area — Serving families in Peth localities for
+              over 3 decades.
+            </p>
+            <a href="tel:+918806883676" class="branch-phone">+91 8806883676</a>
+          </div>
+          <div class="branch-card">
+            <h4>🏥 Magarpatta</h4>
+            <p>
+              Modern clinic serving IT professionals and families in Hadapsar &
+              Magarpatta.
+            </p>
+            <a href="tel:+917720886688" class="branch-phone">+91 7720886688</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-inner">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="logo"
+              >Pearl <span style="color: var(--gold)">Dental</span></a
+            >
+            <p>
+              Providing world-class dental care to Pune and Mumbai since 1985.
+              Your smile is our greatest achievement.
+            </p>
+          </div>
+          <div>
+            <h5>Services</h5>
+            <ul>
+              <li><a href="#">Dental Implants</a></li>
+              <li><a href="#">Smile Makeover</a></li>
+              <li><a href="#">Root Canal</a></li>
+              <li><a href="#">Teeth Whitening</a></li>
+              <li><a href="#">Orthodontics</a></li>
+              <li><a href="#">Pediatric Dentistry</a></li>
+            </ul>
+          </div>
+          <div>
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Our Team</a></li>
+              <li><a href="#">Branches</a></li>
+              <li><a href="#">NRI Dental Tourism</a></li>
+              <li><a href="#book">Book Appointment</a></li>
+              <li><a href="#">Career</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          © 2025 Pearl Dental Clinic & Implant Centre. All rights reserved.
+          &nbsp;|&nbsp; Designed in Pune 🦷
+        </div>
+      </div>
+    </footer>
+
+    <!-- SUCCESS MODAL -->
+    <div class="modal-overlay" id="successModal">
+      <div class="modal-box">
+        <div class="modal-icon">🎉</div>
+        <h3>Appointment Booked!</h3>
+        <p id="modalMsg">
+          Your appointment request has been sent. The doctor has been notified
+          via email and you'll receive a confirmation shortly.
+        </p>
+        <div class="modal-actions">
+          <button class="modal-close" onclick="closeModal()">Close</button>
+          <a
+            class="btn-primary"
+            id="modalWhatsApp"
+            href="#"
+            target="_blank"
+            style="text-decoration: none"
+            >Also notify on WhatsApp</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- TOAST -->
+    <div class="toast" id="toast"></div>
+
+    <script>
+      // ── CONFIG ──
+      let CONFIG = {
+        serviceId: "service_ny7vruo",
+        templateId: "template_al731bo",
+        publicKey: "8GdlvhdTG5P7hhliu",
+        doctorEmail: "prashantsinghallahabad@gmail.com",
+        whatsapp: "919369029221",
+      };
+
+      // Set min date for appointment
+      const today = new Date().toISOString().split("T")[0];
+      document.getElementById("apptDate").setAttribute("min", today);
+
+      // ── FORM DATA HELPER ──
+      function getFormData() {
+        return {
+          name: document.getElementById("patientName").value.trim(),
+          phone: document.getElementById("patientPhone").value.trim(),
+          email: document.getElementById("patientEmail").value.trim(),
+          service: document.getElementById("service").value,
+          date: document.getElementById("apptDate").value,
+          time: document.getElementById("apptTime").value,
+          branch: document.getElementById("branch").value,
+          message: document.getElementById("msgField").value.trim(),
+        };
+      }
+
+      function validateForm(d) {
+        if (!d.name) return "Please enter your name.";
+        if (!d.phone) return "Please enter your phone number.";
+        if (!d.service) return "Please select a service.";
+        if (!d.date) return "Please select a preferred date.";
+        if (!d.time) return "Please select a preferred time.";
+        if (!d.branch) return "Please select a branch.";
+        return null;
+      }
+
+      // ── EMAIL SUBMIT ──
+      async function submitAppointment() {
+        const d = getFormData();
+        const err = validateForm(d);
+        if (err) {
+          showToast("⚠️ " + err, "error");
+          return;
+        }
+
+        const btn = document.getElementById("submitBtn");
+
+        if (!CONFIG.serviceId || !CONFIG.templateId || !CONFIG.publicKey) {
+          showSuccessModal(d, true);
+          return;
+        }
+
+        btn.disabled = true;
+        btn.textContent = "Sending...";
+
+        try {
+          emailjs.init(CONFIG.publicKey);
+          await emailjs.send(CONFIG.serviceId, CONFIG.templateId, {
+            to_email: CONFIG.doctorEmail,
+            patient_name: d.name,
+            patient_phone: d.phone,
+            patient_email: d.email || "Not provided",
+            service: d.service,
+            date: d.date,
+            time: d.time,
+            branch: d.branch,
+            message: d.message || "No additional message.",
+          });
+          showSuccessModal(d, false);
+        } catch (e) {
+          showToast(
+            "❌ Email failed: " + (e.text || e.message || "Unknown error"),
+            "error",
+          );
+        } finally {
+          btn.disabled = false;
+          btn.textContent = "📧 Confirm via Email";
+        }
+      }
+
+      // ── WHATSAPP ──
+      console.log("Emoji test: 🦷 👤 📞");
+      function buildWhatsAppUrl(d) {
+        const num = CONFIG.whatsapp || "919876543210";
+
+        const msg = encodeURIComponent(
+          "🦷 *New Appointment Request - Pearl Dental*\n\n" +
+            "👤 Patient: " +
+            d.name +
+            "\n" +
+            "📞 Phone: " +
+            d.phone +
+            "\n" +
+            "📧 Email: " +
+            (d.email || "Not provided") +
+            "\n" +
+            "🏥 Branch: " +
+            d.branch +
+            "\n" +
+            "🦷 Service: " +
+            d.service +
+            "\n" +
+            "📅 Date: " +
+            d.date +
+            "\n" +
+            "⏰ Time: " +
+            d.time +
+            "\n" +
+            "💬 Message: " +
+            (d.message || "None"),
+        );
+
+        return `https://api.whatsapp.com/send?phone=${num}&text=${msg}`;
+      }
+
+      function sendWhatsApp(e) {
+        e.preventDefault();
+        const d = getFormData();
+        const err = validateForm(d);
+        if (err) {
+          showToast("⚠️ " + err, "error");
+          return;
+        }
+        window.open(buildWhatsAppUrl(d), "_blank");
+        showToast(
+          "✅ WhatsApp opened! Send the message to notify the doctor.",
+          "success",
+        );
+      }
+
+      // ── MODAL ──
+      function showSuccessModal(d, isDemoMode) {
+        const msg = isDemoMode
+          ? `<b>Demo Mode:</b> EmailJS not configured yet. In production, the doctor at ${d.branch} branch will receive an email for ${d.service} on ${d.date} at ${d.time}. Configure EmailJS above to enable real emails.`
+          : `Your appointment for <b>${d.service}</b> at our <b>${d.branch}</b> branch on <b>${d.date}</b> at <b>${d.time}</b> has been confirmed. The doctor has been notified via email.`;
+        document.getElementById("modalMsg").innerHTML = msg;
+        document.getElementById("modalWhatsApp").href = buildWhatsAppUrl(d);
+        document.getElementById("successModal").classList.add("active");
+      }
+
+      function closeModal() {
+        document.getElementById("successModal").classList.remove("active");
+      }
+
+      document
+        .getElementById("successModal")
+        .addEventListener("click", function (e) {
+          if (e.target === this) closeModal();
+        });
+
+      // ── TOAST ──
+      function showToast(msg, type = "") {
+        const t = document.getElementById("toast");
+        t.textContent = msg;
+        t.className = "toast show " + type;
+        setTimeout(() => {
+          t.className = "toast";
+        }, 4000);
+      }
+    </script>
+  </body>
+</html>
