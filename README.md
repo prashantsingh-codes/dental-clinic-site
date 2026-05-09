@@ -8,7 +8,7 @@ A responsive, production-ready dental clinic website built as a front-end practi
 
 ## 🌐 Live Demo
 
-[View Live →](#) *https://dental-clinic-site-omega.vercel.app/*
+[View Live →](https://dental-clinic-site-omega.vercel.app/)
 
 ---
 
